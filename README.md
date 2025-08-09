@@ -55,5 +55,3 @@ Through academic projects, certifications, and research internships, I have gain
 
 ---
 
-
-I can prepare those project PDF summaries for you next so your GitHub link looks like a mini-portfolio Synopsys can’t ignore.
